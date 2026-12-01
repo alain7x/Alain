@@ -1,0 +1,6 @@
+{
+  "name": "Velvet UNO Dare",
+  "description": "An intimate, couple-friendly online UNO Dare card game with real-time multiplayer rooms, vibe-curated dare decks, and long-distance mode.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
